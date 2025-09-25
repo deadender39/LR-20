@@ -1,0 +1,230 @@
+object Calculator: TCalculator
+  Left = 99
+  Height = 480
+  Top = 169
+  Width = 385
+  BorderStyle = bsDialog
+  Caption = 'Калькулятор'
+  ClientHeight = 480
+  ClientWidth = 385
+  DesignTimePPI = 120
+  Font.CharSet = ANSI_CHARSET
+  Font.Height = -20
+  Font.Name = '@Malgun Gothic Semilight'
+  Font.Pitch = fpVariable
+  Font.Quality = fqDraft
+  LCLVersion = '2.2.0.4'
+  object OutNum: TEdit
+    Left = 32
+    Height = 44
+    Top = 16
+    Width = 336
+    Font.CharSet = RUSSIAN_CHARSET
+    Font.Height = -33
+    Font.Name = 'Courier New'
+    Font.Pitch = fpFixed
+    Font.Quality = fqDraft
+    ParentBidiMode = False
+    ParentFont = False
+    ReadOnly = True
+    TabOrder = 0
+  end
+  object DelOne: TButton
+    Left = 34
+    Height = 63
+    Top = 68
+    Width = 124
+    Caption = '<-'
+    OnClick = DeleteOne
+    TabOrder = 1
+  end
+  object CE: TButton
+    Left = 176
+    Height = 64
+    Top = 67
+    Width = 52
+    Caption = 'ce'
+    OnClick = ClickCe
+    TabOrder = 2
+  end
+  object COut: TButton
+    Left = 245
+    Height = 64
+    Top = 68
+    Width = 52
+    Caption = 'c'
+    OnClick = ClickC
+    TabOrder = 3
+  end
+  object SqrtBT: TButton
+    Left = 316
+    Height = 64
+    Top = 67
+    Width = 52
+    Caption = 'Кор'
+    OnClick = ClickSqrt
+    TabOrder = 4
+  end
+  object Seven: TButton
+    Left = 34
+    Height = 64
+    Top = 149
+    Width = 52
+    Caption = '7'
+    OnClick = ClickNumber
+    TabOrder = 5
+  end
+  object Eight: TButton
+    Left = 104
+    Height = 64
+    Top = 149
+    Width = 52
+    Caption = '8'
+    OnClick = ClickNumber
+    TabOrder = 6
+  end
+  object Nine: TButton
+    Left = 175
+    Height = 64
+    Top = 149
+    Width = 52
+    Caption = '9'
+    OnClick = ClickNumber
+    TabOrder = 7
+  end
+  object DivNumber: TButton
+    Left = 245
+    Height = 64
+    Top = 149
+    Width = 52
+    Caption = '/'
+    OnClick = ClickZnak
+    TabOrder = 8
+  end
+  object SqrBT: TButton
+    Left = 316
+    Height = 64
+    Top = 149
+    Width = 52
+    Caption = 'х^2'
+    OnClick = ClickSqr
+    TabOrder = 9
+  end
+  object Four: TButton
+    Left = 33
+    Height = 64
+    Top = 230
+    Width = 52
+    Caption = '4'
+    OnClick = ClickNumber
+    TabOrder = 10
+  end
+  object Five: TButton
+    Left = 104
+    Height = 64
+    Top = 230
+    Width = 52
+    Caption = '5'
+    OnClick = ClickNumber
+    TabOrder = 11
+  end
+  object Six: TButton
+    Left = 175
+    Height = 64
+    Top = 230
+    Width = 52
+    Caption = '6'
+    OnClick = ClickNumber
+    TabOrder = 12
+  end
+  object Multiplication: TButton
+    Left = 245
+    Height = 64
+    Top = 230
+    Width = 52
+    Caption = '*'
+    OnClick = ClickZnak
+    TabOrder = 13
+  end
+  object DivOne: TButton
+    Left = 316
+    Height = 64
+    Top = 230
+    Width = 52
+    Caption = '1/х'
+    OnClick = ClickOneDel
+    TabOrder = 14
+  end
+  object One: TButton
+    Left = 33
+    Height = 64
+    Top = 311
+    Width = 52
+    Caption = '1'
+    OnClick = ClickNumber
+    TabOrder = 15
+  end
+  object Two: TButton
+    Left = 105
+    Height = 64
+    Top = 311
+    Width = 52
+    Caption = '2'
+    OnClick = ClickNumber
+    TabOrder = 16
+  end
+  object Three: TButton
+    Left = 175
+    Height = 64
+    Top = 311
+    Width = 52
+    Caption = '3'
+    OnClick = ClickNumber
+    TabOrder = 17
+  end
+  object Minus: TButton
+    Left = 245
+    Height = 64
+    Top = 311
+    Width = 52
+    Caption = '-'
+    OnClick = ClickZnak
+    TabOrder = 18
+  end
+  object Zero: TButton
+    Left = 32
+    Height = 63
+    Top = 393
+    Width = 124
+    Caption = '0'
+    OnClick = ClickNumber
+    TabOrder = 19
+  end
+  object Point: TButton
+    Left = 175
+    Height = 64
+    Top = 392
+    Width = 52
+    Caption = ','
+    OnClick = ClickZpt
+    TabOrder = 20
+  end
+  object Plus: TButton
+    Left = 245
+    Height = 64
+    Top = 392
+    Width = 52
+    Caption = '+'
+    OnClick = ClickZnak
+    TabOrder = 21
+  end
+  object Equal: TButton
+    Left = 316
+    Height = 145
+    Top = 311
+    Width = 50
+    Caption = '='
+    OnClick = ClickOperand
+    TabOrder = 22
+  end
+end
